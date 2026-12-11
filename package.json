@@ -1,0 +1,55 @@
+{
+  "name": "slay-the-words",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/map.test.ts tests/words.test.ts tests/acts.test.ts",
+    "desktop": "vite build --base ./ && electron .",
+    "dist": "tsc --noEmit && vite build --base ./ && electron-builder --win portable zip",
+    "dist:setup": "tsc --noEmit && vite build --base ./ && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "43.9.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "productName": "SLAY THE WORDS!",
+  "description": "Roguelike typing defense",
+  "author": "ErenosS",
+  "main": "electron/main.cjs",
+  "build": {
+    "appId": "com.erenoss.slaythewords",
+    "productName": "SLAY THE WORDS!",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "zip"
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "SlayTheWords-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "SlayTheWords-${version}-Setup.${ext}",
+      "shortcutName": "SLAY THE WORDS!"
+    },
+    "portable": {
+      "artifactName": "SlayTheWords-${version}-Portable.${ext}"
+    }
+  }
+}
