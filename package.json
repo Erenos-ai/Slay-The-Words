@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --test tests/map.test.ts tests/words.test.ts tests/acts.test.ts",
+    "test": "node --test tests/map.test.ts tests/words.test.ts tests/acts.test.ts tests/lang.test.ts",
     "desktop": "vite build --base ./ && electron .",
     "dist": "tsc --noEmit && vite build --base ./ && electron-builder --win portable zip",
     "dist:setup": "tsc --noEmit && vite build --base ./ && electron-builder --win nsis"

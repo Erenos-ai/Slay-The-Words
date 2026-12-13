@@ -25,7 +25,7 @@ export class MenuScene {
   private words: Drifter[] = [];
   private letters: Drifter[] = [];
   private pool: readonly string[] = [];
-  private lang: Lang = 'tr';
+  private lang: Lang = 'en';
   private time = 0;
   /** Fare konumu -1..1; `ease` yumuşatılmış hâli. */
   private pointer = { x: 0, y: 0 };

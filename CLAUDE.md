@@ -1,7 +1,7 @@
 # SLAY THE WORDS! — Roguelike Typing Defense
 
 ## Proje Özeti
-Tarayıcı tabanlı, yüksek tempolu bir roguelike kelime savunma oyunu. Oyuncu, ekranın sağ kenarından doğup soldaki Savunma Hattına doğru ilerleyen kelimeleri yazarak üssünü korur. Kazanılan her savaşın sonunda 3 rastgele güçlendirme/lanet kartından birini seçerek kendi build'ini kurar. Her Act'in sonunda, oyuncunun önceki savaşlardaki hata ve gecikme verilerini analiz ederek doğrudan zayıf harflerinden saldıran o Act'in boss'u ortaya çıkar. Tüm sesler Web Audio API ile prosedürel olarak üretilir. Oyun adı her yerde `SLAY THE WORDS!` olarak yazılır. Menüde TR / EN dil seçimi vardır; dil arayüzü, kart metinlerini ve kelime havuzunu birlikte değiştirir.
+Tarayıcı tabanlı, yüksek tempolu bir roguelike kelime savunma oyunu. Oyuncu, ekranın sağ kenarından doğup soldaki Savunma Hattına doğru ilerleyen kelimeleri yazarak üssünü korur. Kazanılan her savaşın sonunda 3 rastgele güçlendirme/lanet kartından birini seçerek kendi build'ini kurar. Her Act'in sonunda, oyuncunun önceki savaşlardaki hata ve gecikme verilerini analiz ederek doğrudan zayıf harflerinden saldıran o Act'in boss'u ortaya çıkar. Tüm sesler Web Audio API ile prosedürel olarak üretilir. Oyun adı her yerde `SLAY THE WORDS!` olarak yazılır. Menüde TR / EN dil seçimi vardır; dil arayüzü, kart metinlerini ve kelime havuzunu birlikte değiştirir. Varsayılan dil EN'dir; kayıtlı tercih yoksa `navigator.language` `tr` ile başlıyorsa TR seçilir.
 
 ## Teknoloji ve Mimari Kurallar
 - **Stack:** Vite + TypeScript + HTML5 Canvas (2D) + Saf Web Audio API.

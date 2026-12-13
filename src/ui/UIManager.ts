@@ -210,6 +210,7 @@ export class UIManager {
   private render(view: GameView): void {
     const lang = this.settings.lang;
     document.documentElement.lang = lang;
+    document.title = STRINGS[lang].pageTitle;
     this.applyTheme(view);
     document.body.classList.toggle('calm', this.settings.reducedMotion);
     this.syncMute();

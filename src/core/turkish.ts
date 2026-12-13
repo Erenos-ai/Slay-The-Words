@@ -18,3 +18,7 @@ export function toLetter(key: string, lang: Lang): string | null {
     : normalized.replace(/[ıİ]/, 'i').toLocaleLowerCase('en-US');
   return ALPHABETS[lang].includes(lower) ? lower : null;
 }
+
+/** Kayıtlı tercih yokken kullanılacak dil: tarayıcı dili Türkçe ise TR, değilse EN. */
+export const detectLang = (language: string | undefined): Lang =>
+  language?.toLowerCase().startsWith('tr') ? 'tr' : 'en';

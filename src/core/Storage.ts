@@ -1,10 +1,11 @@
+import { detectLang } from './turkish.ts';
 import type { RunSummary, Settings, Statistics } from './Types';
 
 const SETTINGS_KEY = 'slay-the-words:settings';
 const STATS_KEY = 'slay-the-words:stats';
 
 const DEFAULT_SETTINGS: Settings = {
-  master: 0.8, music: 0.5, sfx: 0.8, muted: false, lang: 'tr', textSize: 'medium',
+  master: 0.8, music: 0.5, sfx: 0.8, muted: false, lang: 'en', textSize: 'medium',
   screenShake: true, reducedMotion: false, renderScale: 1,
 };
 
@@ -40,7 +41,8 @@ function save(key: string, value: object): void {
 export function loadSettings(): Settings {
   const defaults = { ...DEFAULT_SETTINGS };
   // Önceki sürümün ayrı anahtarları.
-  if (localStorage.getItem('slay-the-words:lang') === 'en') defaults.lang = 'en';
+  const oldLang = localStorage.getItem('slay-the-words:lang');
+  defaults.lang = oldLang === 'tr' || oldLang === 'en' ? oldLang : detectLang(navigator.language);
   if (localStorage.getItem('slay-the-words:muted') === '1') defaults.muted = true;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) defaults.reducedMotion = true;
   return load(SETTINGS_KEY, defaults);

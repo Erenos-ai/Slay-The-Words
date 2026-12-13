@@ -3,6 +3,7 @@ import type { CombatModifier, NodeType, ShopItemKind } from '../core/map/types';
 import type { Build, CardType, Lang, Rarity, TextSize } from '../core/Types';
 
 export interface Strings {
+  pageTitle: string;
   subtitle: string;
   play: string;
   howTo: string;
@@ -127,6 +128,7 @@ export interface Strings {
 
 export const STRINGS: Record<Lang, Strings> = {
   tr: {
+    pageTitle: 'SLAY THE WORDS! — Roguelike Kelime Savunması',
     subtitle: 'Hatalarından Beslenen ROGUELIKE Kelime Savunması',
     play: 'OYNA',
     howTo: 'Nasıl Oynanır',
@@ -278,6 +280,7 @@ export const STRINGS: Record<Lang, Strings> = {
     nextFloor: 'Sonraki Act',
   },
   en: {
+    pageTitle: 'SLAY THE WORDS! — Roguelike Typing Defense',
     subtitle: 'A Roguelike Word Defense That Feeds on Your Mistakes',
     play: 'PLAY',
     howTo: 'How to Play',

@@ -44,7 +44,7 @@ export class GameEngine implements GameView, CardApi {
   targetId: number | null = null;
   boss: Boss | null = null;
   frozenFor = 0;
-  lang: Lang = 'tr';
+  lang: Lang = 'en';
   stage = 1;
   floor = 0;
   waveIndex = 0;
